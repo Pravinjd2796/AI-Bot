@@ -1,0 +1,157 @@
+{
+  "session_key": "max_golden-retriever_pravin",
+  "first_seen": "2026-04-14T17:30:54.953015+00:00",
+  "last_seen": "2026-05-07T08:05:14.158843+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 2,
+    "size": "small",
+    "weight": null,
+    "health_conditions": [
+      "itchy skin"
+    ],
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": [
+      "weight management",
+      "more energy"
+    ],
+    "food_preference": [
+      "beef",
+      "salmon"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: Golden Retriever\nAge: 2 years\nSize: small\nWeight: 20 lbs\nHealth Concerns: Low energy\nOwner: Pravin",
+      "timestamp": "2026-04-14T17:28:23.582613+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-04-14T17:30:54.949520+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 2 years\nSize: large\nWeight: 40 lbs\nHealth Concerns: Itchy / dry skin\nOwner: pravin",
+      "timestamp": "2026-04-15T13:25:09.085758+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome golden retriever you are \u2013 it\u2019s lovely to meet you! Pravin, thank you so much for sharing these details about Max with me. Itchy, dry skin can be so uncomfortable for our furry friends, but the right food with plenty of omega-3s can really make a difference in coat health and reduce that irritation. I\u2019d recommend trying Freshpet Select Small Breed Chicken \u2013 it\u2019s got those lovely, nourishing ingredients and is gently cooked to lock in all the goodness. Now, this is my opinion based on my knowledge \u2013 I\u2019d always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-04-15T13:25:13.841482+00:00"
+    },
+    {
+      "role": "user",
+      "content": "Ok, but what about his hair loss?",
+      "timestamp": "2026-04-15T13:26:00.593828+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! It\u2019s good to hear from you and Pravin again \u2013 we were just talking about that lovely coat of yours! Hair loss alongside the itchy skin suggests we need to really focus on those essential fatty acids and a grain-free diet, so I\u2019d suggest adding our Freshpet Grain Free Turkey Recipe with Spinach, Cranberries & Blueberries to his meals. It\u2019s packed with the nutrients Max needs to support healthy skin and a beautiful coat \u2013 and it might give him a little energy boost too! Now, this is my opinion based on my knowledge \u2013 I\u2019d always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-04-15T13:26:06.273682+00:00"
+    },
+    {
+      "role": "user",
+      "content": "He is feeling lazy also.",
+      "timestamp": "2026-04-15T13:26:44.556447+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! It\u2019s good to hear from you again, and I\u2019m sorry to hear he\u2019s feeling a bit lazy on top of the skin issues. Low energy can often be linked to what\u2019s going on with the skin \u2013 when they\u2019re uncomfortable, they don\u2019t feel like playing! I think switching to our Freshpet Grain Free Chicken Recipe with Carrots & Spinach could really help, as it\u2019s packed with protein to give him a little pep in his step. Now, this is my opinion based on my knowledge \u2013 I\u2019d always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-04-15T13:26:48.651131+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 3 years\nSize: small\nWeight: 31 lbs\nHealth Concerns: Dental problems\nOwner: pravin",
+      "timestamp": "2026-04-15T13:34:38.564698+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome golden retriever you are \u2013 it\u2019s a pleasure to meet you! Pravin, thank you for reaching out about Max. Dental problems can be really bothersome for our pups, and the texture of their food can play a big role in keeping those teeth clean. I\u2019d recommend trying Freshpet Select Small Breed Chicken \u2013 the softer texture can be easier on sensitive mouths, and it\u2019s packed with nutrients to keep him feeling his best. Now, this is my opinion based on my knowledge \u2013 I\u2019d always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-04-15T13:34:45.553263+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 3 years\nSize: medium\nHealth Concerns: Low energy\nOwner: pravin",
+      "timestamp": "2026-04-15T15:44:07.780807+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome golden retriever you are \u2013 it\u2019s lovely to meet you! Pravin, thank you so much for sharing these details about Max with me. Low energy can often be a sign that a dog isn\u2019t getting quite the right fuel, and fresh, whole ingredients can make a real difference. I\u2019d recommend trying Freshpet Select Chicken Recipe \u2013 it\u2019s high in protein and gently cooked to preserve all those vital nutrients. Now, this is my opinion based on my knowledge \u2013 I\u2019d always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-04-15T15:44:13.679359+00:00"
+    },
+    {
+      "role": "user",
+      "content": "Does this cause any itchy skin or laziness?",
+      "timestamp": "2026-04-15T15:44:56.133083+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "It\u2019s not typical for Freshpet to *cause* itchy skin or laziness, Max, but sometimes a dog\u2019s body needs a little time to adjust to a new, wholesome diet. If you\u2019re noticing those symptoms after starting the Chicken Recipe, it could be a sign he needs a formula specifically designed for sensitive skin, like our Grain Free Turkey Recipe with Spinach, Cranberries & Blueberries \u2013 the novel protein source might be a better fit. Now, this is my opinion based on my knowledge \u2013 I\u2019d always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-04-15T15:45:05.697650+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 3 years\nSize: medium\nHealth Concerns: Joint pain\nOwner: pravin",
+      "timestamp": "2026-04-28T11:11:45.512954+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome golden retriever you are \u2013 it\u2019s a pleasure to meet you! Pravin, thank you for reaching out about Max. Joint pain can really slow a dog down, and the right nutrition can help support his mobility and comfort. I\u2019d recommend Freshpet Select Chicken & Salmon Recipe \u2013 the salmon is rich in omega-3s, which have anti-inflammatory properties, and the chicken provides the protein he needs to maintain healthy muscle mass. Now, this is my opinion based on my knowledge \u2013 I\u2019d always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-04-28T11:11:53.602036+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 3 years\nSize: medium\nWeight: 2 lbs\nHealth Concerns: Low energy\nOwner: pravin",
+      "timestamp": "2026-05-06T06:53:56.822068+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-05-06T06:56:33.328596+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 0 years\nSize: medium\nHealth Concerns: Weight gain\nOwner: pravin",
+      "timestamp": "2026-05-06T07:06:04.954292+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-05-06T07:08:36.076835+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 3 years\nSize: medium\nFood Preference: beef, salmon\nOwner: pravin",
+      "timestamp": "2026-05-07T08:04:06.334759+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome golden retriever you are \u2013 it\u2019s wonderful to meet you! Pravin, thank you for sharing Max's details with me. Itchy skin can often be alleviated by including omega-3 rich ingredients in his diet, which help promote healthy skin and a shiny coat. I would recommend trying Freshpet Select Salmon Recipe, as it features wild-caught salmon and is designed to support skin health, alongside providing balanced nutrition for energy. Now, this is my opinion based on my knowledge \u2013 I\u2019d always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-05-07T08:04:09.940428+00:00"
+    },
+    {
+      "role": "user",
+      "content": "But I have not selected any HSK option there.",
+      "timestamp": "2026-05-07T08:04:54.765320+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-05-07T08:04:56.819763+00:00"
+    },
+    {
+      "role": "user",
+      "content": "I have not selected any itchy skin option there.",
+      "timestamp": "2026-05-07T08:05:11.587894+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-05-07T08:05:14.157341+00:00"
+    }
+  ]
+}

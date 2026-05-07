@@ -1,0 +1,30 @@
+{
+  "session_key": "max_golden_sarh",
+  "first_seen": "2026-05-06T07:01:13.106336+00:00",
+  "last_seen": "2026-05-06T07:01:13.106391+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 3,
+    "size": "large",
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": [
+      "more energy"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden\nAge: 3 years\nSize: medium\nHealth Concerns: Low energy\nOwner: sarh",
+      "timestamp": "2026-05-06T07:01:12.805600+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-05-06T07:01:13.104752+00:00"
+    }
+  ]
+}

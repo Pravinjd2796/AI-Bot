@@ -1,0 +1,32 @@
+{
+  "session_key": "max_puppy_sarah",
+  "first_seen": "2026-04-15T08:52:21.494125+00:00",
+  "last_seen": "2026-04-15T08:52:21.496078+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 2,
+    "size": "small",
+    "weight": null,
+    "health_conditions": [
+      "sensitive digestion"
+    ],
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": [
+      "weight management"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: puppy\nAge: 2 years\nSize: small\nWeight: 10 lbs\nHealth Concerns: Sensitive stomach\nOwner: sarah",
+      "timestamp": "2026-04-15T08:49:50.384949+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-04-15T08:52:21.471022+00:00"
+    }
+  ]
+}

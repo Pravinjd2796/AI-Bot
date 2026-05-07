@@ -1,0 +1,41 @@
+{
+  "session_key": "nancy_luna_pratibha",
+  "first_seen": "2026-05-07T08:14:21.105443+00:00",
+  "last_seen": "2026-05-07T08:14:55.038388+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 1,
+    "size": "small",
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": null,
+    "food_preference": [
+      "treats"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: nancy\nBreed: luna\nAge: 1 years\nSize: small\nFood Preference: treats\nOwner: pratibha",
+      "timestamp": "2026-05-07T08:14:17.233696+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Nancy! What a delightful little Luna you are! Thank you, Pratibha, for sharing about your sweet pup. Since Luna is just a year old and prefers treats, I recommend the Dog Joy\u00ae turkey bacon treats or the Dognation\u00ae turkey bacon treats. Both are clean label award winners and made from high-quality ingredients, making them a wonderful choice for a tasty reward. With the right treats, you\u2019ll see Luna's tail wagging with joy!",
+      "timestamp": "2026-05-07T08:14:21.103205+00:00"
+    },
+    {
+      "role": "user",
+      "content": "where are the food options?",
+      "timestamp": "2026-05-07T08:14:52.553353+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "For Luna, I recommend the Freshpet Treats Chicken Bites, which are perfect for training and frequent rewards with their real chicken pieces. You might also consider the Freshpet Superfood Bites, packed with antioxidants and tasty ingredients like blueberries and pumpkin \u2014 a delightful treat for her. These options will not only satisfy her treat preference but also support her overall health. Now, this is my opinion based on my knowledge \u2014 I'd always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-05-07T08:14:55.036909+00:00"
+    }
+  ]
+}

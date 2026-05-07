@@ -1,0 +1,41 @@
+{
+  "session_key": "lilly_bichon_sabra",
+  "first_seen": "2026-05-07T08:10:00.392874+00:00",
+  "last_seen": "2026-05-07T08:10:56.175567+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 2,
+    "size": "small",
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": null,
+    "food_preference": [
+      "salmon"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: lilly\nBreed: bichon\nAge: 2 years\nSize: small\nFood Preference: salmon\nOwner: sabra",
+      "timestamp": "2026-05-07T08:09:56.459677+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Lilly! What a lovely Bichon you are! Thank you, Sabra, for sharing this information with me. Since Lilly enjoys salmon and is 2 years old, a diet that supports her healthy coat and provides omega-3s will be beneficial. I recommend the Freshpet Select Salmon Recipe as it features wild-caught salmon, along with wholesome ingredients like sweet potatoes and broccoli. It'll truly help her coat shine and maintain overall health. \n\nRemember, the right food can make a real difference in her wellbeing!",
+      "timestamp": "2026-05-07T08:10:00.392559+00:00"
+    },
+    {
+      "role": "user",
+      "content": "I think she is also having some trouble in diet, so what I can suggest.",
+      "timestamp": "2026-05-07T08:10:54.079130+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "For Lilly's dietary troubles, a gentle approach with easily digestible ingredients is essential. Since she enjoys salmon, I suggest the Freshpet Select Small Breed Chicken, Beef, Egg & Salmon Recipe with Sweet Potatoes & Spinach. This formula is designed specifically for small breeds and offers wholesome ingredients that are easier on their tummies.\n\nNow, this is my opinion based on my knowledge \u2014 I'd always encourage you to check with a qualified veterinarian as well. The right food can truly make a difference for Lilly's overall health!",
+      "timestamp": "2026-05-07T08:10:56.173631+00:00"
+    }
+  ]
+}

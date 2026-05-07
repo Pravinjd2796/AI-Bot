@@ -1,0 +1,30 @@
+{
+  "session_key": "max_3_sarah",
+  "first_seen": "2026-05-06T07:05:46.215785+00:00",
+  "last_seen": "2026-05-06T07:05:46.215890+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 3,
+    "size": "medium",
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": [
+      "weight management"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: 3\nAge: 3 years\nSize: medium\nHealth Concerns: Weight gain\nOwner: sarah",
+      "timestamp": "2026-05-06T07:03:15.192339+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-05-06T07:05:46.209789+00:00"
+    }
+  ]
+}

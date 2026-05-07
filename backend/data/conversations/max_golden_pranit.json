@@ -1,0 +1,31 @@
+{
+  "session_key": "max_golden_pranit",
+  "first_seen": "2026-05-07T08:26:26.369533+00:00",
+  "last_seen": "2026-05-07T08:26:26.369571+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 0,
+    "size": "large",
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": null,
+    "food_preference": [
+      "treats"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden\nAge: 0 years\nFood Preference: treats\nOwner: pranit",
+      "timestamp": "2026-05-07T08:26:22.970768+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome Golden Retriever you are! Thank you, Pranit, for sharing about your lovely pup. Since Max is just a puppy, it's essential to provide him with treats that support his growth and development. I recommend Freshpet Superfood Bites, which are packed with antioxidants and superfoods, perfect for his training sessions. You might also like the Dog Joy\u00ae chicken treats, which are tasty and healthy for your little one. The right treats will certainly make a real difference in his training and overall health!",
+      "timestamp": "2026-05-07T08:26:26.369126+00:00"
+    }
+  ]
+}

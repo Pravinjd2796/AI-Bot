@@ -1,0 +1,31 @@
+{
+  "session_key": "lilly_nancy_sabra",
+  "first_seen": "2026-05-07T08:30:13.084056+00:00",
+  "last_seen": "2026-05-07T08:30:13.084091+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 1,
+    "size": null,
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": null,
+    "food_preference": [
+      "treats"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: lilly\nBreed: nancy\nAge: 1 years\nFood Preference: treats\nOwner: sabra",
+      "timestamp": "2026-05-07T08:30:10.595938+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Lilly! What a delightful Nancy you are! Thank you, Sabra, for sharing about your lovely pup. Since Lilly is just a year old and has a preference for treats, I've lined up some wonderful options just for her \u2014 scroll down on this screen to browse all the products! Those tasty treats will surely bring joy to her day.",
+      "timestamp": "2026-05-07T08:30:13.083722+00:00"
+    }
+  ]
+}

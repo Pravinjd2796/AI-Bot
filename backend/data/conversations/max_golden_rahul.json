@@ -1,0 +1,30 @@
+{
+  "session_key": "max_golden_rahul",
+  "first_seen": "2026-04-28T11:13:55.854650+00:00",
+  "last_seen": "2026-04-28T11:13:55.854698+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 2,
+    "size": "large",
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": [
+      "more energy"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden\nAge: 2 years\nSize: medium\nHealth Concerns: Low energy\nOwner: rahul",
+      "timestamp": "2026-04-28T11:13:51.256307+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome Golden Retriever! Rahul, thank you for reaching out \u2013 it\u2019s wonderful you\u2019re looking for ways to help Max feel his best. When a dog is lacking energy, it often comes down to needing a boost of high-quality protein and easily digestible nutrients to really fuel their system. I\u2019d recommend trying the Freshpet Large Dog Multi-Protein Recipe, as it\u2019s packed with the goodness Max needs to get up and go, and the Freshpet Select Large Breed Beef can also help support his overall vitality. Remember, the right food can truly make a world of difference in a dog\u2019s energy levels \u2013 you\u2019ll likely see a happier, more playful Max in no time! Now, this is my opinion based on my knowledge \u2013 I'd always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-04-28T11:13:55.854314+00:00"
+    }
+  ]
+}

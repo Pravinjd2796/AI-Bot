@@ -1,0 +1,42 @@
+{
+  "session_key": "max_golen-retriever_pravin",
+  "first_seen": "2026-05-03T08:39:59.796786+00:00",
+  "last_seen": "2026-05-03T08:40:55.195896+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 2,
+    "size": "medium",
+    "weight": null,
+    "health_conditions": [
+      "itchy skin"
+    ],
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": [
+      "more energy"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golen retriever\nAge: 2 years\nSize: medium\nHealth Concerns: Itchy / dry skin\nOwner: pravin",
+      "timestamp": "2026-05-03T08:39:55.277393+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome Golden Retriever! Pravin, thank you so much for reaching out \u2013 I\u2019m happy to help. Itchy skin is often a sign of sensitivities, and the right food can really make a difference by nourishing the skin from the inside out with essential fatty acids. For Max, I\u2019d recommend trying Freshpet Select Beef Recipe, as well as supplementing with Dog Joy\u00ae turkey bacon treats for dogs \u2013 the simple ingredients and lack of grains can be very soothing. I truly believe a switch to fresh, whole foods will bring Max some much-needed relief, and help him feel like his best self again! Now, this is my opinion based on my knowledge \u2013 I'd always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-05-03T08:39:59.796565+00:00"
+    },
+    {
+      "role": "user",
+      "content": "Hey, my talk is having low energy ratio as well.",
+      "timestamp": "2026-05-03T08:40:51.693355+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "To help boost Max\u2019s energy alongside addressing his itchy skin, a higher protein diet will be beneficial, providing the fuel he needs to play and thrive. I recall we discussed his skin sensitivities previously, and the Freshpet Complete Nutrition Chicken Recipe would be a great choice \u2013 it\u2019s packed with protein and essential nutrients to support both energy levels and healthy skin. Remember, a good diet is foundational, but it\u2019s always wise to discuss any significant changes with your veterinarian to ensure it\u2019s the perfect fit for Max.",
+      "timestamp": "2026-05-03T08:40:55.194979+00:00"
+    }
+  ]
+}

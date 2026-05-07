@@ -1,0 +1,31 @@
+{
+  "session_key": "nick_german-shephord_rahul",
+  "first_seen": "2026-05-07T08:24:56.368934+00:00",
+  "last_seen": "2026-05-07T08:24:56.368964+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 0,
+    "size": "medium",
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": [
+      "more energy"
+    ],
+    "food_preference": null
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: nick\nBreed: german shephord\nAge: 0 years\nSize: medium\nHealth Concerns: Low energy\nOwner: rahul",
+      "timestamp": "2026-05-07T08:24:53.300149+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Nick! What a strong and handsome German Shepherd you are! Thank you, Rahul, for bringing your sweet pup to me. \n\nTo help with Nick's low energy, a high-protein diet with fresh ingredients can make a real difference. I recommend trying the Freshpet Vital Grain-Free Turkey, which is full of real turkey and other nutritious ingredients that will provide the energy boost he needs. \n\nWith the right food, I\u2019m confident Nick will feel more lively and vibrant in no time!",
+      "timestamp": "2026-05-07T08:24:56.368628+00:00"
+    }
+  ]
+}

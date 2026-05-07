@@ -1,0 +1,29 @@
+{
+  "session_key": "max_bichon_greg",
+  "first_seen": "2026-05-07T08:29:22.393300+00:00",
+  "last_seen": "2026-05-07T08:29:22.393330+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 2,
+    "size": "small",
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": null,
+    "food_preference": null
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: bichon\nAge: 2 years\nSize: small\nHealth Concerns: Joint pain\nOwner: greg",
+      "timestamp": "2026-05-07T08:29:19.065391+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a delightful Bichon you are! Thank you, Greg, for reaching out. For Max's joint pain, it's important to provide him with a diet that supports joint health, such as those with glucosamine and omega-3 fatty acids. I'd always encourage you to check with a qualified veterinarian as well. I've lined up chicken options just for Max\u2014scroll down on this screen to browse all the products! You\u2019re doing a great job taking care of him.",
+      "timestamp": "2026-05-07T08:29:22.393093+00:00"
+    }
+  ]
+}

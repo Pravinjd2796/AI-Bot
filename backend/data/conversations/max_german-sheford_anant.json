@@ -1,0 +1,41 @@
+{
+  "session_key": "max_german-sheford_anant",
+  "first_seen": "2026-05-07T08:20:42.035720+00:00",
+  "last_seen": "2026-05-07T08:21:24.974928+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 2,
+    "size": "medium",
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": null,
+    "food_preference": [
+      "turkey"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: german sheford\nAge: 2 years\nSize: medium\nFood Preference: turkey\nOwner: anant",
+      "timestamp": "2026-05-07T08:20:38.860334+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a magnificent German Shepherd you are! Thank you, Anant, for sharing about your lovely pup. Since Max prefers turkey and is two years old, it\u2019s important to give him a diet that supports his energy and overall health. I recommend the Freshpet Vital Grain-Free Turkey for its simple ingredients and high-quality protein, perfect for sensitive tummies. Alternatively, the Freshpet Vital Raw Turkey Patties provide a wholesome, raw option that\u2019s great for his nutritional needs as well. The right food will surely make a positive difference for Max!",
+      "timestamp": "2026-05-07T08:20:42.035388+00:00"
+    },
+    {
+      "role": "user",
+      "content": "Where are the production?",
+      "timestamp": "2026-05-07T08:21:22.117847+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "For Max, I recommend the Freshpet Vital Grain-Free Turkey, which is ideal for his preferences and provides complete nutrition without fillers. This recipe is crafted to be gentle on sensitive stomachs, ensuring he gets the wholesome goodness he deserves. Additionally, the Freshpet Vital Raw Turkey Patties are another wonderful option, offering a raw turkey formula rich in nutrients, perfect for an energetic young pup like him. The right food really can make a difference in Max's health and vitality! \n\nAs for production, Freshpet products are made in the United States, ensuring high-quality standards and fresh ingredients. Now, this is my opinion based on my knowledge \u2014 I'd always encourage you to check with a qualified veterinarian as well. Scroll down below our chat to see all the products I've lined up for you!",
+      "timestamp": "2026-05-07T08:21:24.973765+00:00"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "session_key": "max_golden-retriever_sarah",
+  "first_seen": "2026-04-14T14:52:01.065969+00:00",
+  "last_seen": "2026-05-07T07:43:11.344244+00:00",
+  "dog_profile": {
+    "name": "Max",
+    "breed": "Golden Retriever",
+    "age": 2,
+    "size": "large",
+    "weight": null,
+    "health_conditions": [
+      "itchy skin"
+    ],
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": [
+      "more energy",
+      "weight management"
+    ]
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "Hello",
+      "timestamp": "2025-01-01"
+    },
+    {
+      "role": "assistant",
+      "content": "Hi Max!",
+      "timestamp": "2025-01-01"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 2 years\nSize: medium\nHealth Concerns: Itchy / dry skin\nOwner: sarah",
+      "timestamp": "2026-04-15T13:22:58.075047+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-04-15T13:22:59.962812+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 3 years\nSize: medium\nHealth Concerns: Low energy\nOwner: sarah",
+      "timestamp": "2026-04-15T16:07:52.000074+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome Golden Retriever! Sarah, thank you for reaching out \u2013 I\u2019m happy to help. Itchy skin often stems from sensitivities, and a diet rich in omega-3 fatty acids can really help soothe inflammation and improve coat health, while also giving him a nice energy boost. I\u2019d recommend trying the Freshpet Large Dog Multi-Protein Recipe, as it\u2019s packed with those beneficial fats and wholesome ingredients to get Max feeling his best. Remember, this is my opinion based on my knowledge \u2013 I\u2019d always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-04-15T16:07:55.632593+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 0 years\nSize: medium\nWeight: 24 lbs\nHealth Concerns: Weight gain\nOwner: sarah",
+      "timestamp": "2026-05-06T06:52:17.181349+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-05-06T06:52:17.644455+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 0 years\nSize: medium\nHealth Concerns: Low energy\nOwner: sarah",
+      "timestamp": "2026-05-07T07:42:24.336122+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a handsome Golden Retriever! Thank you, Sarah, for sharing this with me. If Max is experiencing low energy, it could be beneficial to shift to a diet that supports vitality\u2014rich in protein and wholesome ingredients. The Freshpet Large Dog Multi-Protein Recipe is a great choice, as it provides a balanced combination of proteins to help him feel more energetic. Remember, this is my opinion based on my knowledge \u2014 I'd always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-05-07T07:42:28.755376+00:00"
+    },
+    {
+      "role": "user",
+      "content": "Can you provide the list of products from Freshman?",
+      "timestamp": "2026-05-07T07:43:08.584739+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "It's always a pleasure to hear from you again, Sarah! I remember our chats about Max and his health. For his itchy skin and to support his energy levels while managing his weight, I would recommend the Freshpet Large Breed: Chicken, Beef, Egg & Salmon Recipe with Pumpkin & Spinach. It\u2019s not only packed with wholesome ingredients but also won the Clean Label Project Purity Award for its high standards.\n\nAdditionally, the Grain-Free Wild Alaskan Pollock & Atlantic Salmon is another excellent option, rich in omega-3 fatty acids to help improve his coat and skin condition. Just remember, this is my opinion based on my knowledge \u2014 I'd always encourage you to check with a qualified veterinarian as well.",
+      "timestamp": "2026-05-07T07:43:11.342886+00:00"
+    }
+  ]
+}
