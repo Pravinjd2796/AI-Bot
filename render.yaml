@@ -9,12 +9,16 @@ services:
     envVars:
       - key: OPENAI_API_KEY
         sync: false
+      - key: PYTHON_VERSION
+        value: 3.11.9
       - key: CHROMA_PERSIST_DIR
         value: ./data/chroma_db
       - key: WHISPER_MODEL
         value: tiny.en
       - key: EDGE_TTS_VOICE
         value: en-US-GuyNeural
+      - key: PIP_NO_CACHE_DIR
+        value: "1"
     plan: starter
 
   - type: web
