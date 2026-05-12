@@ -3,7 +3,7 @@ services:
     name: freshpet-buddy-backend
     runtime: python
     rootDir: backend
-    buildCommand: pip install -r requirements.txt && cd .. && python scripts/ingest.py
+    buildCommand: pip install -r requirements.txt
     startCommand: uvicorn main:asgi_app --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
     envVars:
@@ -15,7 +15,7 @@ services:
         value: tiny.en
       - key: EDGE_TTS_VOICE
         value: en-US-GuyNeural
-    plan: free
+    plan: starter
 
   - type: web
     name: freshpet-buddy-frontend

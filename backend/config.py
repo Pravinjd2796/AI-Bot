@@ -1,15 +1,17 @@
 from pathlib import Path
-from pydantic_settings import BaseSettings
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
+    model_config = SettingsConfigDict(
+        env_file=Path(__file__).parent / ".env",
+        case_sensitive=False,
+        extra="ignore",
+    )
+
     openai_api_key: str
     chroma_persist_dir: str = "./data/chroma_db"
     whisper_model: str = "tiny.en"
     edge_tts_voice: str = "en-US-GuyNeural"
-    
-    class Config:
-        env_file = ".env"
-        case_sensitive = False
 
 settings = Settings()
 
