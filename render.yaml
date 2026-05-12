@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: freshpet-buddy-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && cd .. && python scripts/ingest.py
+    startCommand: uvicorn main:asgi_app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: CHROMA_PERSIST_DIR
+        value: ./data/chroma_db
+      - key: WHISPER_MODEL
+        value: tiny.en
+      - key: EDGE_TTS_VOICE
+        value: en-US-GuyNeural
+    plan: free
+
+  - type: web
+    name: freshpet-buddy-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: out
+    envVars:
+      - key: NEXT_PUBLIC_BACKEND_URL
+        sync: false
+    plan: free

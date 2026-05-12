@@ -1,7 +1,7 @@
 {
   "session_key": "max_golden-retriever_sarah",
   "first_seen": "2026-04-14T14:52:01.065969+00:00",
-  "last_seen": "2026-05-07T07:43:11.344244+00:00",
+  "last_seen": "2026-05-12T02:52:20.225257+00:00",
   "dog_profile": {
     "name": "Max",
     "breed": "Golden Retriever",
@@ -16,6 +16,9 @@
     "owner_goals": [
       "more energy",
       "weight management"
+    ],
+    "food_preference": [
+      "salmon"
     ]
   },
   "conversation_history": [
@@ -78,6 +81,16 @@
       "role": "assistant",
       "content": "It's always a pleasure to hear from you again, Sarah! I remember our chats about Max and his health. For his itchy skin and to support his energy levels while managing his weight, I would recommend the Freshpet Large Breed: Chicken, Beef, Egg & Salmon Recipe with Pumpkin & Spinach. It\u2019s not only packed with wholesome ingredients but also won the Clean Label Project Purity Award for its high standards.\n\nAdditionally, the Grain-Free Wild Alaskan Pollock & Atlantic Salmon is another excellent option, rich in omega-3 fatty acids to help improve his coat and skin condition. Just remember, this is my opinion based on my knowledge \u2014 I'd always encourage you to check with a qualified veterinarian as well.",
       "timestamp": "2026-05-07T07:43:11.342886+00:00"
+    },
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: golden retriever\nAge: 0 years\nSize: medium\nFood Preference: salmon\nOwner: sarah",
+      "timestamp": "2026-05-12T02:52:18.746920+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm having a little trouble right now. Please try again in a moment!",
+      "timestamp": "2026-05-12T02:52:20.222363+00:00"
     }
   ]
 }

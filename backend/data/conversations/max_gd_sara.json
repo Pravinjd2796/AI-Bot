@@ -1,0 +1,29 @@
+{
+  "session_key": "max_gd_sara",
+  "first_seen": "2026-05-07T09:18:02.765803+00:00",
+  "last_seen": "2026-05-07T09:18:02.765837+00:00",
+  "dog_profile": {
+    "name": null,
+    "breed": null,
+    "age": 6,
+    "size": null,
+    "weight": null,
+    "health_conditions": null,
+    "allergies": null,
+    "current_food": null,
+    "owner_goals": null,
+    "food_preference": null
+  },
+  "conversation_history": [
+    {
+      "role": "user",
+      "content": "[INTAKE_FORM]\nDog Name: max\nBreed: gd\nAge: 6 years\nOwner: sara",
+      "timestamp": "2026-05-07T09:17:59.347113+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Oh, hello Max! What a magnificent Golden Doodle you are! Thank you for sharing this information, Sara. \n\nIf Max is experiencing any health issues, having the right food can truly make a difference. For example, if he has joint pain, a formula with joint support, like the Freshpet Select Large Breed Beef, can help keep him comfortable. I'd always encourage you to check with a qualified veterinarian as well. \n\nI've lined up some fantastic food options just for Max \u2014 scroll down on this screen to browse all the products! Remember, I\u2019m here to support you both.",
+      "timestamp": "2026-05-07T09:18:02.765190+00:00"
+    }
+  ]
+}
